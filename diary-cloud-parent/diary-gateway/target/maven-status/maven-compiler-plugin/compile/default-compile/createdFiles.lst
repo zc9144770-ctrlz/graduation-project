@@ -1,0 +1,4 @@
+com\peizheng\gateway\config\SecurityConfig.class
+com\peizheng\gateway\DiaryGatewayApplication.class
+com\peizheng\gateway\filter\AuthGlobalFilter.class
+com\peizheng\gateway\utils\JwtUtils.class

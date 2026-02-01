@@ -1,0 +1,12 @@
+com\peizheng\diary\mapper\TagMapper.class
+com\peizheng\diary\service\impl\DiaryServiceImpl.class
+com\peizheng\diary\entity\Tag.class
+com\peizheng\diary\DiaryApplication.class
+com\peizheng\diary\common\Result.class
+com\peizheng\diary\mapper\DiaryTagMapper.class
+com\peizheng\diary\controller\DiaryController.class
+com\peizheng\diary\entity\DiaryTag.class
+com\peizheng\diary\dto\DiaryDTO.class
+com\peizheng\diary\service\DiaryService.class
+com\peizheng\diary\entity\Diary.class
+com\peizheng\diary\mapper\DiaryMapper.class

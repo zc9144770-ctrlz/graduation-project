@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: diary-gateway
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+    gateway:
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            # 1. 必须使用 allowedOrigins (旧版本支持)
+            # 2. 必须指定具体的前端地址 (不能用 *)，否则 allow-credentials: true 会报错
+            # 请根据你实际的前端运行地址修改下面的列表
+            allowedOrigins:
+              - "http://localhost:8080"
+              - "http://127.0.0.1:8080"
+              - "http://192.168.0.104:8080" # uni-app H5 调试时的地址
+            allowedMethods: "*"
+            allowedHeaders: "*"
+            allow-credentials: true
+            max-age: 3600
+      routes:
+        - id: user-service-route
+          uri: lb://user-service
+          predicates:
+            - Path=/api/user/**
+          filters:
+            - StripPrefix=2
+        - id: diary-service-route
+          uri: lb://diary-service
+          predicates:
+            - Path=/api/diary/**
+          filters:
+            - StripPrefix=1
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.http.server.reactive: DEBUG
+    org.springframework.web.reactive: DEBUG
+    reactor.netty: DEBUG

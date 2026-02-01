@@ -1,0 +1,14 @@
+com\peizheng\user\dto\LoginRequest.class
+com\peizheng\user\config\SecurityConfig.class
+com\peizheng\user\filter\JwtAuthenticationTokenFilter.class
+com\peizheng\user\service\impl\UserDetailsServiceImpl.class
+com\peizheng\user\utils\JwtUtils.class
+com\peizheng\user\UserApplication.class
+com\peizheng\user\common\Result.class
+com\peizheng\user\dto\RegisterRequest.class
+com\peizheng\user\mapper\UserMapper.class
+com\peizheng\user\service\impl\UserServiceImpl.class
+com\peizheng\user\service\UserService.class
+com\peizheng\user\controller\UserController.class
+com\peizheng\user\common\JwtUtils.class
+com\peizheng\user\entity\User.class
